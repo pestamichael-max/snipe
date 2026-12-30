@@ -21,4 +21,6 @@ Load the drum clips on any General MIDI drum kit. The chop clips expect one bar 
 - Nobody has recorded a check of the clips in Ableton Live for this release.
 - The clips are MIDI notes only. Snipe includes no recordings or samples.
 
+**The clips you make with Snipe are yours to use, including in music you sell.** You do not need a commercial licence for that.
+
 Licensed under AGPL-3.0; see [LICENSE](LICENSE). Commercial licences are available from Griswold & Hamilton Technologies LLC.
