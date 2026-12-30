@@ -4,7 +4,7 @@ Make original breakbeats as MIDI files, in the spirit of the classic breaks and 
 
 Snipe writes 23 clips: a four-bar home break called the Stagger, versions that drift further from it, chopped versions for a sliced sample, and a set that repairs itself step by step. The same seed always gives the same clips.
 
-It needs Python 3.8 or later and nothing else.
+It is written for Python 3.8 or later and needs nothing else. It is tested on 3.9, 3.10, 3.12 and 3.14.
 
 ```sh
 python3 snipe.py                  # all the clips, in ./snipe_out
